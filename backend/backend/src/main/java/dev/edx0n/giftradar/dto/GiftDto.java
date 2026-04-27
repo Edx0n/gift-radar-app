@@ -1,0 +1,1 @@
+package dev.edx0n.giftradar.dto; import jakarta.validation.constraints.*; public record GiftDto(@NotBlank String recipient, @NotBlank String item, @Positive double budget, @NotBlank String occasion, @NotBlank String status, String url) {}

@@ -1,0 +1,1 @@
+export type Status = 'idea' | 'bought' | 'given'; export interface Gift { id: string; recipient: string; title: string; budget: number; occasion: string; url: string; status: Status; date: string; }

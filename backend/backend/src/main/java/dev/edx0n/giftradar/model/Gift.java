@@ -1,0 +1,1 @@
+package dev.edx0n.giftradar.model; public record Gift(String id, String recipient, String item, double budget, String occasion, String status, String url) {}
